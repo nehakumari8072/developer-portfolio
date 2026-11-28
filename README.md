@@ -19,7 +19,7 @@
 ---
 
 ## Learning Roadmap
-My 6-semester learning plan will be added soon.
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
 
 ## Progress Tracker
 Coding platform progress will be added soon.
